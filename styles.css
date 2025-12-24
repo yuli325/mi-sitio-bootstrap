@@ -1,0 +1,58 @@
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Título */
+.titulo-principal {
+    font-weight: bold;
+    letter-spacing: 2px;
+    animation: aparecer 1.5s ease-in-out;
+}
+
+/* Animación */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(-15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Botón Bootstrap personalizado */
+.btn-primary {
+    background-color: #1f3c88;
+    border: none;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #162a5f;
+    transform: scale(1.05);
+}
+
+/* Cards */
+.card {
+    border-radius: 15px;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* Footer */
+footer a {
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+/* Media Query */
+@media (max-width: 576px) {
+    header {
+        background-color: #f8f9fa;
+        padding: 20px;
+    }
+}
